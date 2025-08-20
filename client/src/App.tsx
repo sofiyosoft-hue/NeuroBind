@@ -11,6 +11,7 @@ import Contact from "@/pages/contact";
 import NotFound from "@/pages/not-found";
 import FloatingParticles from "@/components/ui/floating-particles";
 import EnhancedFloatingButtons from "@/components/ui/enhanced-floating-buttons";
+import VoiceCommandIndicator from "@/components/ui/voice-command-indicator";
 
 function Router() {
   return (
@@ -33,6 +34,7 @@ function App() {
         <Router />
         <FloatingParticles count={15} speed={0.3} />
         <EnhancedFloatingButtons />
+        <VoiceCommandIndicator />
       </TooltipProvider>
     </QueryClientProvider>
   );

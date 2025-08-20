@@ -6,7 +6,7 @@ import NeuralBackground from "../ui/neural-background";
 export default function HeroSection() {
   return (
     <section 
-      id="home" 
+      id="hero" 
       className="relative min-h-screen flex items-center justify-center overflow-hidden bg-gradient-to-br from-neural-bg via-deep-purple to-neural-bg"
       onMouseMove={(e) => {
         // Pass mouse events to neural background

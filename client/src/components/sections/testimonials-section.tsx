@@ -56,7 +56,7 @@ export default function TestimonialsSection() {
   }, [autoPlay, isAnimating]);
 
   return (
-    <section className="py-20 bg-gradient-to-br from-neural-bg to-deep-purple">
+    <section id="testimonials" className="py-20 bg-gradient-to-br from-neural-bg to-deep-purple">
       <div className="container mx-auto px-6">
         <div className="text-center mb-16">
           <h2 className="text-5xl font-montserrat font-bold mb-6">

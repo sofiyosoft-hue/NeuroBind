@@ -12,6 +12,8 @@ This is a full-stack web application for Neuro Binding, a Bangladesh-based neuro
 - ✓ Project successfully migrated from Replit Agent to Replit environment
 - ✓ All security practices and client/server separation maintained
 - ✓ Application running on port 5000 and accessible externally
+- ✓ Voice commands feature implemented with speech recognition API
+- ✓ Navigation, scrolling, and section navigation voice commands functional
 
 # User Preferences
 
@@ -21,6 +23,7 @@ Animation preferences: Dynamic animations and interactive elements throughout al
 Home page: Include short summary of all pages content for easy navigation and overview.
 Home page preference: Show all page sections directly on home page (section by section) rather than summary cards.
 Home page: Include short summary of all pages content for easy navigation and overview.
+Voice commands: Implement voice navigation feature with commands like "scroll up", "go to services", "go home", etc. that works when website tab is active.
 
 # System Architecture
 
@@ -56,6 +59,7 @@ Home page: Include short summary of all pages content for easy navigation and ov
 - **Components**: Comprehensive shadcn/ui component library with custom neural animations
 - **Responsive Design**: Mobile-first approach with breakpoint-based responsive design
 - **Animations**: Custom CSS animations for neural network effects, particle systems, and interactive elements
+- **Voice Commands**: Speech recognition API integration for hands-free navigation with commands like "scroll up", "go to services", "go home"
 
 # External Dependencies
 

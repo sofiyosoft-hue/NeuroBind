@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Link, useLocation } from "wouter";
 import logoAsset from "@assets/Logo_1755595120037.png";
+import VoiceCommandButton from "@/components/ui/voice-command-button";
 
 export default function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -37,7 +38,11 @@ export default function Navigation() {
             </Link>
           </div>
           
-          <div className="hidden md:flex items-center space-x-8">
+          <div className="hidden md:flex items-center space-x-6">
+            <VoiceCommandButton 
+              variant="outline" 
+              className="text-white border-purple-500/30 hover:border-purple-400 hover:bg-purple-500/10" 
+            />
             <Link href="/" className={`relative group hover:text-electric-blue transition-all duration-300 transform hover:scale-105 ${
               isActive("/") ? "text-electric-blue" : ""
             }`}>
@@ -87,6 +92,12 @@ export default function Navigation() {
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
           <div className="md:hidden mt-4 glassmorphism-dark rounded-2xl p-6 animate-slide-down">
+            <div className="flex justify-center mb-4">
+              <VoiceCommandButton 
+                variant="outline" 
+                className="text-white border-purple-500/30 hover:border-purple-400 hover:bg-purple-500/10" 
+              />
+            </div>
             <div className="flex flex-col space-y-4">
               <Link 
                 href="/"
